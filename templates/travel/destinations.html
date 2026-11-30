@@ -1,0 +1,146 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WanderWay | Destinations</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+
+</head>
+
+<body>
+
+
+    <header class="header">
+
+        <a href="{% url 'home' %}" class="logo">WanderWay<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+        <nav class="nav">
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'services' %}">Services</a>
+            <a href="{% url 'packages' %}">Packages</a>
+            <a href="{% url 'destinations' %}" class="active">Destinations</a>
+            <a href="{% url 'about' %}">About</a>
+        </nav>
+        <a href="{% url 'home' %}#booking" class="header-button">Plan a Trip</a> 
+
+    </header>
+
+    <section class="page-matter">
+        <h1>Popular Destinations</h1>
+        <p>Discover beautiful places and create wonderful memories.</p>
+
+    </section>
+
+    <section class="section">
+        <div class="main-heading">
+            <p class="pg">EXPLORE INDIA</p>
+            <h2>Beautiful Places to Visit</h2>
+            <p>Find inspiration for your next adventure.</p>
+
+        </div>
+
+        <div class="destinations">
+
+            <div class="destination">
+                <img src="{% static 'images/goa.jpg' %}" alt="Goa">
+                <div class="destination-label">
+
+                    <h3>Goa</h3>
+                    <p>Beaches and Sunsets</p>
+                    <a href="{% url 'home' %}?destination=Goa#booking">
+                        Plan Your Trip 
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="destination">
+                <img src="{% static 'images/kerala.jpg' %}" alt="Kerala">
+                <div class="destination-label">
+                    <h3>Kerala</h3>
+                    <p>Backwaters and Greenery</p>
+                    <a href="{% url 'home' %}?destination=Kerala#booking">
+                        Plan Your Trip 
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="destination">
+                <img src="{% static 'images/manali.jpg' %}" alt="Manali">
+                <div class="destination-label">
+                    <h3>Manali</h3>
+                    <p>Mountains and Snow</p>
+                    <a href="{% url 'home' %}?destination=Manali#booking">
+                        Plan Your Trip 
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+   <footer class="footer-section">
+        <div class="footer">
+
+            <div>
+
+                <h2>WanderWay.</h2>
+                <p>Explore More, Worry Less.</p>
+
+            </div>
+
+            <div>
+                <a href="{% url 'home' %}">Home</a>
+                <a href="{% url 'services' %}">Services</a>
+                <a href="{% url 'packages' %}">Packages</a>
+                <a href="{% url 'destinations' %}">Destinations</a>
+                <a href="{% url 'about' %}">About</a>
+
+            </div>
+
+            <div>
+
+                <h3>Our Services</h3>
+                <p>Flight Booking</p>
+                <p>Hotel Booking</p>
+                <p>Cab Booking</p>
+                <p>Travel Guide</p>
+
+            </div>
+
+
+            <div>
+
+                <h3>Contact</h3>
+                <p class="contact-item">
+                    <img src="{% static 'icons/mail.svg.svg' %}" alt="mail">
+                    Email: travel@gmail.com</p>
+                <p class="contact-item">
+                    <img src="{% static 'icons/phone.svg.svg' %} " alt="phone">
+                    Phone: +91 1234567890</p>
+                <p>Visakhapatnam, India</p>
+
+            </div>
+
+        </div>
+
+        
+    </footer>
+
+    <script src="{% static 'script.js' %}"></script>
+
+</body>
+</html>

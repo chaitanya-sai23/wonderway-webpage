@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Successful</title>
+</head>
+
+<body>
+
+    <h1>Booking Submitted Successfully!</h1>
+    <h3>Thank you for choosing WanderWay.</h3>
+    <p>Destination: {{ booking.destination }}</p>
+    <p>Check In: {{ booking.check_in }}</p>
+    <p>Check Out: {{ booking.check_out }}</p>
+    <p>Adults: {{ booking.adults }}</p>
+    <p>Children: {{ booking.children }}</p>
+    <p>Status: {{ booking.status }}</p>
+    <a href="{% url 'home' %}">Back to Home</a>
+
+</body>
+
+</html>
